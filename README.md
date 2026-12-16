@@ -22,7 +22,7 @@ Videojuego educativo sobre el ciberacoso, desarrollado en equipo.
 
 - Jurado evaluador en la VI Feria Gamer de la Universidad del Norte (2026)
 - Staff de logística en el evento DataBridge de la Universidad del Norte (2026)
-- Miembro de AESS – IEEE, capítulo Universidad del Norte
+- Miembro de VTS (Vehicular Technology Society) – IEEE, capítulo Universidad del Norte
 
 ## 📫 Contacto
 
